@@ -1,7 +1,7 @@
-# Welcome to the AlcoParty wiki!
+# Welcome to the SoundBand wiki!
 
-## What is AlcoParty
-AlcoParty is a cross-platform application for synchronous music playback on all your devices.
+## What is SoundBand
+SoundBand is a cross-platform application for synchronous music playback on all your devices.
 supported platform: 
 1. Linux
 2. Android 
