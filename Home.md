@@ -7,4 +7,4 @@ supported platform:
 2. Android 
 3. Windows 
 
-Build instructions will appear later for each of the platforms.
+[Build instructions](https://github.com/QuasarApp/SoundBand/wiki/Builds)
